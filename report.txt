@@ -1,0 +1,11 @@
+Info: Processing symbol 'SW1:'.
+Info: Processing symbol 'SW2:'.
+Info: Processing symbol 'SW3:'.
+Info: Processing symbol 'U1:'.
+Error: Cannot add SW1 (no footprint assigned).
+Error: Cannot add SW2 (no footprint assigned).
+Error: Cannot add SW3 (no footprint assigned).
+Error: Cannot add U1 (no footprint assigned).
+
+
+Info: Total warnings: 0, errors: 4.
