@@ -1,4 +1,4 @@
-# Junimo Board
+
 
 A custom 3-key macropad with a rotary encoder and OLED display, designed from scratch as part of Hack Club's Hackpad program.
 
@@ -69,6 +69,16 @@ Estimated total development time:
 | 3D Printed Case        |         1 |
 
 ---
+
+##Pictures
+<img width="1454" height="772" alt="image" src="https://github.com/user-attachments/assets/f30aa780-2adc-4dbb-b23b-a516fbcc1609" />
+<img width="917" height="668" alt="image" src="https://github.com/user-attachments/assets/900f9e20-b6be-4d9a-af5f-4e0949160e98" />
+<img width="647" height="400" alt="image" src="https://github.com/user-attachments/assets/74572757-49e6-47e0-9c41-4ea4c20f0fb7" />
+<img width="1073" height="779" alt="image" src="https://github.com/user-attachments/assets/78a23400-5348-44a9-9df8-502fcc577242" />
+
+
+
+
 
 
 ## Future Improvements
