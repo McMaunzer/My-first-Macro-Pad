@@ -1,4 +1,4 @@
-# JUniMoBoard
+# Junimo Board
 
 A custom 3-key macropad with a rotary encoder and OLED display, designed from scratch as part of Hack Club's Hackpad program.
 
